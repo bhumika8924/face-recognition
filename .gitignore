@@ -1,0 +1,16 @@
+# Python cache and virtual environment
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Local datasets and generated model outputs
+dataset/
+trained_model.yml
+labels.json
+
+# Local editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
